@@ -1,0 +1,4 @@
+D:\Info\SearchSerialPort\SearchSerialPort\bin\Debug\SearchSerialPort.dll
+D:\Info\SearchSerialPort\SearchSerialPort\bin\Debug\SearchSerialPort.pdb
+D:\Info\SearchSerialPort\SearchSerialPort\obj\Debug\SearchSerialPort.dll
+D:\Info\SearchSerialPort\SearchSerialPort\obj\Debug\SearchSerialPort.pdb
